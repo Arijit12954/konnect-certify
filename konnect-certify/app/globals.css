@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+:root{--espresso:#302019;--chocolate:#432c22;--walnut:#795548;--beige:#e8dccf;--ivory:#f8f5ef;--gold:#c5a572;--ink:#211c19;--muted:#81736a}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--ivory);color:var(--ink);font-family:Arial,Helvetica,sans-serif}
+a{color:inherit;text-decoration:none}
+.serif{font-family:Georgia,"Times New Roman",serif}
+::selection{background:#d9c4a5;color:#302019}
